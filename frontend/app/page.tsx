@@ -54,7 +54,7 @@ export default function Home() {
 
             <div className="w-full max-w-2xl text-center mb-12 animate-in fade-in slide-in-from-top-4 duration-700 delay-200">
                 <p className="text-xl text-gray-400 mb-8">
-                    Turn any GitHub repository into beautiful documentation in seconds.
+                    Universal AI documentation for any repository. Fast, full-stack, and reliable.
                 </p>
 
                 <form onSubmit={handleGenerate} className="relative group">
@@ -77,7 +77,7 @@ export default function Home() {
                             {loading ? (
                                 <>
                                     <Loader2 className="w-5 h-5 animate-spin" />
-                                    Generating...
+                                    Analyzing...
                                 </>
                             ) : (
                                 <>
@@ -101,11 +101,11 @@ export default function Home() {
             {!documentation && !loading && (
                 <div className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-6 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-500">
                     {[
-                        { title: "Smart Analysis", desc: "Uses AST to understand code structure, classes, and functions." },
-                        { title: "AI Powered", desc: "Powered by Groq Llama 3 for high-quality technical writing." },
-                        { title: "No Data Kept", desc: "Repositories are cloned temporarily and deleted immediately." }
+                        { title: "Polyglot Support", desc: "Documents any language—Java, Go, Rust, PHP, C++, and more." },
+                        { title: "AI Reliability", desc: "Dual-provider fallback across Groq and OpenRouter to avoid rate limits." },
+                        { title: "Full-Stack Aware", desc: "Analyzes both frontend and backend as a unified architectural system." }
                     ].map((feature, i) => (
-                        <div key={i} className="glass p-6 text-left">
+                        <div key={i} className="glass p-6 text-left border border-white/5 hover:border-blue-500/30 transition-colors">
                             <h3 className="text-lg font-semibold text-white mb-2">{feature.title}</h3>
                             <p className="text-gray-400 text-sm leading-relaxed">{feature.desc}</p>
                         </div>
